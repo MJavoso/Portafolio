@@ -1,0 +1,30 @@
+[
+    {
+        "titulo": "Comunicación efectiva",
+        "descripcion": "Capacidad para expresar ideas de manera estructurada y fundamentada, adaptando la explicación según el contexto. Procuro preparar mis propuestas mediante notas o diagramas para facilitar su comprensión, así como mantener una actitud abierta a la retroalimentación y al intercambio de ideas."
+    },
+    {
+        "titulo": "Resolución de problemas",
+        "descripcion": "Cuento con una sólida capacidad analítica para identificar, comprender y resolver problemas complejos. Me caracterizo por abordar los desafíos de manera estructurada, investigar sus causas raíz y evaluar distintas alternativas antes de implementar una solución."
+    },
+    {
+        "titulo": "Trabajo en equipo",
+        "descripcion": "Me caracterizo por fomentar un ambiente de colaboración y confianza, manteniendo una actitud amistosa y una disposición constante para apoyar a mis compañeros. Participo en la resolución conjunta de problemas, comparto conocimientos técnicos y contribuyo al aprendizaje de los demás."
+    },
+    {
+        "titulo": "Aprendizaje autónomo",
+        "descripcion": "Tengo iniciativa para adquirir nuevos conocimientos y desarrollar habilidades por cuenta propia. Utilizo recursos educativos y documentación para aprender nuevas tecnologías, complementando el aprendizaje teórico con proyectos prácticos que me permiten experimentar y aplicar los conceptos adquiridos."
+    },
+    {
+        "titulo": "Adaptabilidad",
+        "descripcion": "Cuento con disposición para enfrentar nuevos desafíos y ajustarme a diferentes entornos de trabajo. Me adapto al uso de nuevas tecnologías mediante la investigación y experimentación práctica, así como a diferentes dinámicas de colaboración, procurando mantener una comunicación abierta y cordial con mis compañeros."
+    },
+    {
+        "titulo": "Iniciativa",
+        "descripcion": "Me caracterizo por identificar oportunidades de mejora durante el desarrollo de actividades y proyectos. Procuro comunicar mis propuestas al equipo, fundamentar sus beneficios y participar activamente en su implementación cuando son aprobadas."
+    },
+    {
+        "titulo": "Pensamiento crítico",
+        "descripcion": "Procuro evaluar diferentes propuestas y soluciones considerando sus ventajas, desventajas y costos de implementación. Utilizo mis conocimientos y experiencias previas para identificar posibles inconvenientes, cuestionar alternativas y aportar argumentos que contribuyan a una toma de decisiones fundamentada."
+    }
+]

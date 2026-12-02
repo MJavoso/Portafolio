@@ -1,0 +1,22 @@
+[
+    {
+        "titulo": "Lenguajes",
+        "items": ["Kotlin", "Java", "Python", "JavaScript", "TypeScript", "Dart"]
+    },
+    {
+        "titulo": "Frameworks y Tecnologías Frontend",
+        "items": ["Android", "React", "Ionic", "Flutter", "Compose Multiplatform", "TailwindCSS", "Bootstrap", "CSS"]
+    },
+    {
+        "titulo": "Frameworks Backend & Fullstack",
+        "items": ["Ktor", "Django & Django REST Framework", "Spring Boot", "FastAPI", "Flask"]
+    },
+    {
+        "titulo": "Bases de datos",
+        "items": ["PostgreSQL", "MySQL", "MariaDB"]
+    },
+    {
+        "titulo": "Colud & DevOps",
+        "items": ["Git", "GitHub", "GitLab", "Docker", "Jenkins", "Nginx", "AWS", "Ubuntu Linux"]
+    }
+]

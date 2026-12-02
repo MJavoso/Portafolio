@@ -12,6 +12,17 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^7.4.13"
+    "astro": "^7.4.12",
+    "zod": "^4.6.7"
+  },
+  "pnpm": {
+    "overrides": {
+      "@astrojs/compiler-binding": "0.5.2",
+      "@astrojs/compiler-binding-linux-x64-gnu": "0.5.2"
+    }
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5"
   }
 }

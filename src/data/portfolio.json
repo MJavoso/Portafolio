@@ -1,0 +1,74 @@
+[
+  {
+    "titulo": "Desarrollador Full Stack | Laboratorio de Innovación y Tecnología Computacional",
+    "imagenes": [
+      "/images/portfolio/te_2_720.png",
+      "/images/portfolio/te_4_720.png",
+      "/images/portfolio/te_3_720.png",
+      "/images/portfolio/te_1_720.png"
+    ],
+    "stack": [
+      "Flutter",
+      "Ktor",
+      "PostgreSQL",
+      "Docker",
+      "Nginx",
+      "GitHub",
+      "Ubuntu Linux"
+    ],
+    "acercaDe": "Desarrollamos una herramienta de análisis integral para trayectorias escolares de los alumnos de la Universidad Autónoma de Zacatecas.\nEntre las principales funcionalidades, se implementó la generación y aplicación de cuestionarios, así como la generación de reportes en gráficas y CSV. Se crearon herramientas visuales para el seguimiento oportuno de alumnos, consumiendo APIs institucionales, como calificaciones, mentorías recibidas por alumnos, citas con el psicólogo de la unidad académica y bajas escolares.",
+    "responsabilidades": [
+      "Junto con mi equipo de desarrollo, ideamos e implementamos soluciones escalables para la continuación del sistema de Trayectoria Escolar.",
+      "Modelado, integración y consumo de información persistida en PostgreSQL.",
+      "Participé en la definición de requerimientos, y en la construcción de arquitectura del sistema.",
+      "Generé soluciones para conectar distintos servicios externos para obtener datos que complementaran el sistema."
+    ],
+    "fechaInicio": "Septiembre 2025",
+    "fechaFin": "Noviembre 2026"
+  },
+  {
+    "titulo": "Desarrollador Web & Mobile | Salud Continua",
+    "imagenes": [
+      "/images/portfolio/smartconsult.png"
+    ],
+    "stack": [
+      "Django",
+      "Django REST",
+      "Docker",
+      "Ionic",
+      "React",
+      "GitLab"
+    ],
+    "acercaDe": "Formé parte del equipo de desarrollo y mantenimiento de Smart Consult, una plataforma para una clínica de fisioterapia que ayudaba a administrar las citas, así como el seguimiento de recetas, cotizaciones, pagos, entre otros; gestionar el personal médico, tutoriales de ejercicios de rehabilitación y consultorios.",
+    "responsabilidades": [
+      "Desarrollo de una aplicación móvil utilizando Ionic y React, integrándola con el sistema existente mediante una API REST desarrollada con Django REST Framework",
+      "Reutilización de modelos y funcionalidades del backend existente para facilitar la integración de la aplicación con la infraestructura del sistema.",
+      "Mantenimiento evolutivo y correctivo de Smart Consult, incluyendo la implementación de nuevas funcionalidades y la resolución de errores.",
+      "Uso de Docker para trabajar con el entorno de ejecución del sistema."
+    ],
+    "fechaInicio": "Junio 2026",
+    "fechaFin": "Noviembre 2026"
+  },
+  {
+    "titulo": "Web developer | Consejo Zacatecano de Ciencia, Tecnología e Innovación",
+    "imagenes": [
+      "/images/portfolio/cozcyt.png"
+    ],
+    "stack": [
+      "Django",
+      "Bootstrap",
+      "JavaScript",
+      "CSS",
+      "GitHub"
+    ],
+    "acercaDe": "Junto a mi equipo, desarrollamos un sistema para apoyar la gestión de apoyos que ofrecía el COZCyT a los investigadores que formaran parte del Sistema Nacional de Investigadores (SNI) o a profesionales que buscaban financiamiento de sus investigaciones y/o proyectos.",
+    "responsabilidades": [
+      "Colaboré en la implementación de un sistema de solicitud de apoyos económicos para web con Python y Django.",
+      "Validación de documentos PDF en búsqueda de posible malware.",
+      "Integración de bases de datos MySQL",
+      "Aplicación de Design Thinking para la planificación y diseño del sistema."
+    ],
+    "fechaInicio": "Marzo 2023",
+    "fechaFin": "Junio 2023"
+  }
+]
