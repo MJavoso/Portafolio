@@ -16,7 +16,7 @@
         "items": ["PostgreSQL", "MySQL", "MariaDB"]
     },
     {
-        "titulo": "Colud & DevOps",
+        "titulo": "Cloud & DevOps",
         "items": ["Git", "GitHub", "GitLab", "Docker", "Jenkins", "Nginx", "AWS", "Ubuntu Linux"]
     }
 ]
