@@ -2,10 +2,10 @@
   {
     "titulo": "Desarrollador Full Stack | Laboratorio de Innovación y Tecnología Computacional",
     "imagenes": [
-      "/images/portfolio/te_2_720.png",
-      "/images/portfolio/te_4_720.png",
-      "/images/portfolio/te_3_720.png",
-      "/images/portfolio/te_1_720.png"
+      "images/portfolio/te_2_720.png",
+      "images/portfolio/te_4_720.png",
+      "images/portfolio/te_3_720.png",
+      "images/portfolio/te_1_720.png"
     ],
     "stack": [
       "Flutter",
@@ -29,7 +29,7 @@
   {
     "titulo": "Desarrollador Web & Mobile | Salud Continua",
     "imagenes": [
-      "/images/portfolio/smartconsult.png"
+      "images/portfolio/smartconsult.png"
     ],
     "stack": [
       "Django",
@@ -52,7 +52,7 @@
   {
     "titulo": "Web developer | Consejo Zacatecano de Ciencia, Tecnología e Innovación",
     "imagenes": [
-      "/images/portfolio/cozcyt.png"
+      "images/portfolio/cozcyt.png"
     ],
     "stack": [
       "Django",
